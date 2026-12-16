@@ -1,8 +1,8 @@
 {
   "name": "rankability",
   "displayName": "Rankability",
-  "version": "0.2.2",
-  "description": "AI search and SEO workflows for your business or clients: benchmark visibility across Google and AI platforms, find competitor citation gaps, create and refresh content, review site health, and report on measured progress. Built for business owners, marketing teams, consultants, and agencies.",
+  "version": "0.3.0",
+  "description": "AI search, B2A, and SEO workflows for your business or clients: benchmark visibility across Google and AI platforms, check AI agent readiness, review Agent Analytics, find competitor citation gaps, create and refresh content, review site health, and report on measured progress. Built for business owners, marketing teams, consultants, and agencies.",
   "author": {
     "name": "Rankability",
     "url": "https://www.rankability.com"
@@ -17,7 +17,10 @@
     "ai-visibility",
     "rank-tracking",
     "agency",
-    "content-optimization"
+    "content-optimization",
+    "b2a",
+    "agent-analytics",
+    "agent-readiness"
   ],
   "repository": "https://github.com/gotchseo/rankability-claude-plugin",
   "privacyPolicyUrl": "https://www.rankability.com/privacy/",
