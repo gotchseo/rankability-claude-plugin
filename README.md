@@ -1,6 +1,6 @@
 # Rankability for Claude
 
-Rankability helps business owners, in-house marketing teams, consultants, and agencies track and improve AI search visibility. This plugin connects Claude to your Rankability account so you can review how your business or clients appear in Google and AI platforms, find competitor citation gaps, create and refresh content, review technical issues, and share measured progress.
+Rankability is AI visibility software for agencies. This plugin connects Claude to your Rankability account so you can review how each client appears in Google and AI platforms, find competitor citation gaps, create and refresh content, review technical issues, and share measured progress.
 
 ## What's included
 
