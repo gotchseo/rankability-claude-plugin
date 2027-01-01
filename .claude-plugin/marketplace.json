@@ -1,6 +1,6 @@
 {
   "name": "rankability",
-  "description": "Rankability's plugin for Claude: AI search visibility and SEO for your business or clients.",
+  "description": "The Claude plugin for Rankability, AI visibility software for agencies.",
   "owner": {
     "name": "Rankability",
     "url": "https://www.rankability.com"
@@ -9,7 +9,7 @@
     {
       "name": "rankability",
       "source": "./",
-      "description": "AI search and SEO workflows for businesses, marketing teams, consultants, and agencies, powered by your Rankability account."
+      "description": "Rankability is AI visibility software for agencies. Track mentions and citations, find citation gaps, create content, run audits, and report to clients from Claude."
     }
   ]
 }
